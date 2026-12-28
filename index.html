@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b16">
+<meta name="description" content="Manasa M B — AI & ML engineering student building full-stack and AI-powered applications.">
+<title>Manasa M B | AI & Software Developer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#090b16;--panel:#111426;--panel2:#151a30;--text:#f3f5ff;--muted:#a4abc4;--line:rgba(173,185,255,.15);--violet:#a78bfa;--cyan:#67e8f9;--pink:#f0abfc;--green:#9ae6b4;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 8%,rgba(124,87,255,.16),transparent 34%),radial-gradient(ellipse at 90% 32%,rgba(49,188,218,.10),transparent 32%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:auto,auto,48px 48px,48px 48px}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono{font-family:"DM Mono",monospace;letter-spacing:.04em}.eyebrow{color:var(--cyan);font:500 12px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.16em}.muted{color:var(--muted)}
+nav{position:sticky;top:0;z-index:20;background:rgba(9,11,22,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:19px;font-weight:800;letter-spacing:-.06em}.brand span{color:var(--violet)}.nav-links{display:flex;gap:28px;align-items:center;font-size:12px;color:var(--muted)}.nav-links a:hover{color:var(--cyan)}.nav-cta{border:1px solid rgba(167,139,250,.55);padding:10px 16px;border-radius:999px;color:var(--text)!important}
+.hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px;padding:88px 0 96px}.availability{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:#c8d0e9;font:11px "DM Mono",monospace;background:rgba(255,255,255,.025)}.dot{width:7px;height:7px;border-radius:50%;background:#8ff0b1;box-shadow:0 0 14px #8ff0b1}
+h1{font-size:clamp(48px,7vw,84px);line-height:1.02;letter-spacing:-.075em;margin:24px 0 20px;font-weight:800}.gradient{background:linear-gradient(100deg,#c4b5fd 5%,#67e8f9 55%,#f0abfc 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:16px;line-height:1.9;color:#b7bfd8;max-width:610px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0 28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-size:13px;font-weight:800;transition:.25s;border:1px solid var(--line)}.btn.primary{background:linear-gradient(110deg,#9b87ff,#65dff0);color:#0b0d19;border:0}.btn.secondary{background:rgba(255,255,255,.035)}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(111,94,255,.18)}.quick-links{display:flex;gap:20px;flex-wrap:wrap;font:11px "DM Mono",monospace;color:#9da8c8}.quick-links a{border-bottom:1px solid rgba(103,232,249,.35);padding-bottom:3px}
+.hero-art{position:relative;min-height:420px;display:grid;place-items:center}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(103,232,249,.23),rgba(167,139,250,.12) 42%,transparent 70%);filter:blur(4px)}.orbit{position:absolute;width:360px;height:360px;border:1px solid rgba(167,139,250,.22);border-radius:50%;transform:rotate(-24deg) scaleY(.72)}.orbit.two{width:420px;height:420px;transform:rotate(55deg) scaleY(.55);border-color:rgba(103,232,249,.18)}.code-card{position:relative;width:min(100%,390px);background:rgba(17,20,38,.88);border:1px solid rgba(167,139,250,.28);border-radius:20px;box-shadow:0 28px 90px rgba(0,0,0,.38),0 0 55px rgba(124,87,255,.12);overflow:hidden;transform:rotate(2deg)}.code-top{display:flex;align-items:center;gap:7px;padding:15px 18px;border-bottom:1px solid var(--line);color:#7f89a9;font:10px "DM Mono",monospace}.ball{width:7px;height:7px;border-radius:50%;background:#fda4af}.ball:nth-child(2){background:#fcd34d}.ball:nth-child(3){background:#86efac}.code-body{padding:23px 25px 27px;font:12px/2 "DM Mono",monospace;color:#bdc6e5}.code-body .purple{color:#c4b5fd}.code-body .blue{color:#67e8f9}.code-body .pink{color:#f0abfc}.code-body .green{color:#9ae6b4}.code-foot{border-top:1px solid var(--line);padding:13px 18px;display:flex;justify-content:space-between;color:#7f89a9;font:9px "DM Mono",monospace}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-28px;position:relative}.stat{padding:19px 22px;background:rgba(17,20,38,.8);border:1px solid var(--line);border-radius:15px}.stat strong{display:block;font-size:25px;letter-spacing:-.05em}.stat span{font-size:11px;color:var(--muted)}
+section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:36px}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.065em;line-height:1.1;margin:9px 0 0}.section-head p{max-width:430px;color:var(--muted);font-size:13px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:linear-gradient(145deg,rgba(21,26,48,.94),rgba(15,18,34,.92));border:1px solid var(--line);border-radius:20px;padding:28px}.about-main p{color:#b6bfd8;font-size:14px;line-height:1.95;margin:12px 0}.quote{font-size:23px;line-height:1.45;letter-spacing:-.04em;font-weight:700;margin:8px 0 22px}.quote em{font-style:normal;color:var(--cyan)}.mini-label{font:10px "DM Mono",monospace;color:#8f9ab9;text-transform:uppercase;letter-spacing:.14em}.focus-list{display:grid;gap:14px;margin-top:18px}.focus-item{display:flex;gap:13px;align-items:flex-start}.focus-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:rgba(167,139,250,.12);color:var(--violet);flex:none}.focus-item b{display:block;font-size:13px}.focus-item span{font-size:11px;color:var(--muted)}
+.project-tools{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:23px}.filter{background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:#aab3cf;font:11px "DM Mono",monospace;cursor:pointer}.filter.active,.filter:hover{background:rgba(167,139,250,.16);border-color:rgba(167,139,250,.6);color:#eeeaff}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(20,25,47,.98),rgba(13,16,30,.98));border:1px solid var(--line);border-radius:20px;padding:25px;transition:.28s}.project:hover{transform:translateY(-5px);border-color:rgba(103,232,249,.42);box-shadow:0 20px 50px rgba(0,0,0,.2)}.project.featured{grid-column:span 2;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;background:linear-gradient(115deg,rgba(35,31,68,.9),rgba(15,24,43,.96))}.project-number{font:11px "DM Mono",monospace;color:var(--cyan)}.project h3{font-size:21px;line-height:1.3;letter-spacing:-.04em;margin:12px 0}.project p{font-size:12px;line-height:1.85;color:#aeb8d3;margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font:9px "DM Mono",monospace;color:#c3c9df;border:1px solid rgba(176,188,255,.16);background:rgba(255,255,255,.025);padding:6px 8px;border-radius:6px}.project-side{border:1px solid rgba(103,232,249,.16);border-radius:15px;background:rgba(5,10,22,.3);padding:20px;display:flex;flex-direction:column;justify-content:center;gap:13px}.metric{padding-bottom:12px;border-bottom:1px solid var(--line)}.metric:last-child{border:0;padding:0}.metric strong{display:block;font-size:14px;color:#e5e7ff}.metric span{font-size:10px;color:#8f9ab9}
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.experience{padding:25px;border:1px solid var(--line);border-radius:18px;background:rgba(17,20,38,.7)}.exp-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.exp-top h3{font-size:17px;line-height:1.4;margin:0}.date{font:10px "DM Mono",monospace;color:var(--cyan);white-space:nowrap}.company{font-size:12px;color:var(--violet);margin:5px 0 14px}.experience ul{padding-left:17px;margin:0;color:#adb7d1;font-size:12px;line-height:1.9}.experience li{margin:6px 0}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-box{padding:21px;border:1px solid var(--line);border-radius:16px;background:rgba(17,20,38,.72)}.skill-box h3{font-size:13px;margin:0 0 14px}.skill-box p{margin:0;color:#aeb8d3;font-size:11px;line-height:2}
+.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{border-left:2px solid var(--violet);padding:4px 0 5px 19px}.edu h3{font-size:15px;margin:0 0 5px}.edu p{font-size:11px;color:var(--muted);margin:0}.edu .result{color:var(--cyan);font:11px "DM Mono",monospace;margin-top:10px}
+.credential-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.credential-list{display:grid;gap:10px}.credential{display:flex;justify-content:space-between;gap:15px;padding:13px 15px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:11px;font-size:11px}.credential span{color:var(--muted);text-align:right;white-space:nowrap}.achievement-list{display:grid;gap:13px}.achievement{display:flex;gap:12px;color:#b8c1d9;font-size:12px}.achievement i{font-style:normal;color:var(--cyan)}
+.contact{padding-bottom:80px}.contact-card{position:relative;overflow:hidden;padding:48px;border:1px solid rgba(167,139,250,.32);border-radius:24px;background:radial-gradient(ellipse at 90% 0%,rgba(103,232,249,.14),transparent 45%),linear-gradient(120deg,rgba(35,29,68,.9),rgba(15,22,42,.96))}.contact-card h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.07em;line-height:1.1;margin:12px 0}.contact-card p{max-width:550px;color:#b8c1d9;font-size:13px}.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.contact-links a{font-size:11px;border:1px solid var(--line);border-radius:10px;padding:11px 14px;background:rgba(255,255,255,.04)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#7f89a9;font:10px "DM Mono",monospace}.footer-inner{display:flex;justify-content:space-between;gap:15px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding:70px 0 75px}.hero-art{min-height:350px}.stats{margin-top:0}.nav-links{gap:14px}.project.featured{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:min(100% - 30px,var(--max))}.nav-inner{height:65px}.nav-links a:not(.nav-cta){display:none}.hero{padding:58px 0}.hero-art{min-height:310px}.code-card{max-width:330px}.orbit{width:300px;height:300px}.orbit.two{width:340px;height:340px}.stats{grid-template-columns:1fr;gap:9px}.stat{display:flex;align-items:center;justify-content:space-between}.stat strong{font-size:21px}section{padding:75px 0}.section-head{display:block}.section-head p{margin-top:13px}.about-grid,.projects,.exp-grid,.education-grid,.credential-grid{grid-template-columns:1fr}.project.featured{grid-column:auto}.skills-grid{grid-template-columns:1fr 1fr}.contact-card{padding:29px 22px}.credential{display:block}.credential span{display:block;text-align:left;margin-top:4px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* Premium visual refinement */
+:root{--bg:#080a13;--panel:#101526;--panel2:#171d32;--text:#f7f8ff;--muted:#a9b1c8;--line:rgba(190,199,255,.13);--violet:#b9a2ff;--cyan:#73e5ee;--max:1180px}
+body{background:radial-gradient(ellipse at 76% 10%,rgba(99,75,190,.17),transparent 30%),radial-gradient(ellipse at 8% 45%,rgba(30,142,160,.09),transparent 28%),#080a13}
+body:before{opacity:.38;background-size:auto,auto,64px 64px,64px 64px}
+.wrap{width:min(var(--max),calc(100% - 56px))}
+nav{background:rgba(8,10,19,.76);border-bottom:1px solid rgba(190,199,255,.1)}
+.nav-inner{height:82px}.brand{font-size:21px}.nav-links{font-size:12px;gap:32px}.nav-cta{padding:11px 18px;border-radius:8px;background:rgba(185,162,255,.08)}
+.hero{min-height:720px;gap:54px;padding:92px 0 110px;position:relative}
+.hero:after{content:'PORTFOLIO / 2026';position:absolute;right:0;bottom:35px;color:rgba(180,190,220,.35);font:10px 'DM Mono',monospace;letter-spacing:.2em}
+.availability{border-color:rgba(115,229,238,.25);background:rgba(115,229,238,.055);padding:9px 15px}
+h1{font-size:clamp(54px,7.5vw,94px);line-height:.99;letter-spacing:-.085em;margin:25px 0 24px}
+.hero-copy{font-size:15px;max-width:570px;color:#bac3d9;line-height:1.95}
+.hero-actions{margin:34px 0 30px}.btn{border-radius:8px;padding:14px 21px}.btn.primary{background:linear-gradient(110deg,#b6a0ff,#70e1e9);box-shadow:0 10px 35px rgba(120,105,230,.18)}.btn.secondary{border-color:rgba(190,199,255,.24)}
+.quick-links{gap:24px}.quick-links a{color:#c6cce0;border-bottom-color:rgba(115,229,238,.55);letter-spacing:.09em}
+.hero-art{min-height:460px}.orb{width:390px;height:390px;background:radial-gradient(circle at 48% 45%,rgba(112,225,233,.22),rgba(146,115,245,.17) 43%,transparent 72%);filter:blur(1px)}.orbit{width:410px;height:410px;border-color:rgba(185,162,255,.27)}.orbit.two{width:470px;height:470px;border-color:rgba(115,229,238,.2)}
+.code-card{width:min(100%,410px);border-radius:15px;background:linear-gradient(145deg,rgba(19,25,45,.97),rgba(10,14,27,.97));border-color:rgba(185,162,255,.35);box-shadow:0 32px 100px rgba(0,0,0,.52),0 0 75px rgba(124,100,245,.16);transform:rotate(0deg)}.code-top{padding:17px 20px}.code-body{padding:27px 29px 30px;font-size:12px}.code-foot{padding:15px 20px}
+.stats{gap:0;margin-top:-32px;border:1px solid var(--line);border-radius:14px;background:rgba(15,20,36,.8);overflow:hidden;backdrop-filter:blur(15px)}.stat{border:0;border-radius:0;background:transparent;padding:22px 27px}.stat+.stat{border-left:1px solid var(--line)}.stat strong{font-size:29px}.stat span{font:10px 'DM Mono',monospace;letter-spacing:.04em}
+section{padding:118px 0}.section-head{margin-bottom:42px}.section-head h2{font-size:clamp(36px,4.4vw,54px)}.section-head p{font-size:13px;line-height:1.9}
+.panel,.project,.experience,.skill-box{border-radius:14px;background:linear-gradient(145deg,rgba(18,24,43,.94),rgba(11,15,28,.96));border-color:rgba(190,199,255,.12)}.panel{padding:32px}.quote{font-size:26px}.about-main p{font-size:13px}.focus-item{padding:8px 0}.focus-icon{border-radius:9px;background:rgba(185,162,255,.13)}
+.project-tools{gap:10px;margin-bottom:27px}.filter{padding:10px 16px;border-radius:7px;letter-spacing:.1em}.filter.active{background:linear-gradient(110deg,rgba(185,162,255,.18),rgba(115,229,238,.09));border-color:rgba(185,162,255,.55)}
+.projects{gap:20px}.project{padding:29px;min-height:280px}.project:before{content:'';position:absolute;top:0;left:0;width:100%;height:2px;background:linear-gradient(90deg,rgba(185,162,255,.8),rgba(115,229,238,.1),transparent)}.project:hover{transform:translateY(-7px);border-color:rgba(115,229,238,.35);box-shadow:0 25px 60px rgba(0,0,0,.28)}.project.featured{padding:34px;min-height:350px;background:linear-gradient(115deg,rgba(39,34,75,.72),rgba(12,22,39,.96))}.project h3{font-size:23px;line-height:1.25;margin:15px 0}.project p{font-size:12px;line-height:1.95;color:#b7c0d7}.project-number{letter-spacing:.1em}.project-side{background:rgba(5,10,22,.38);border-color:rgba(115,229,238,.2);padding:24px}.tag{border-radius:5px;background:rgba(255,255,255,.035);padding:7px 9px}
+.exp-grid{gap:20px}.experience{padding:29px}.experience ul{font-size:12px;line-height:2}.date{padding:6px 8px;border:1px solid rgba(115,229,238,.2);border-radius:5px;background:rgba(115,229,238,.05)}
+.skills-grid{gap:15px}.skill-box{padding:24px;min-height:150px;transition:.25s}.skill-box:hover{transform:translateY(-4px);border-color:rgba(185,162,255,.35)}.skill-box h3{font-size:14px;color:#e8e7ff}.skill-box p{font-size:11px;line-height:2.15}
+.edu{padding:7px 0 7px 22px;border-left:2px solid var(--cyan)}.credential{padding:15px 16px;border-radius:8px;background:rgba(255,255,255,.03);line-height:1.6}.achievement{line-height:1.75}
+.contact-card{padding:58px;border-radius:16px;background:radial-gradient(ellipse at 92% 8%,rgba(115,229,238,.15),transparent 38%),linear-gradient(120deg,rgba(38,32,72,.95),rgba(12,20,37,.98));box-shadow:0 30px 90px rgba(0,0,0,.25)}.contact-card h2{font-size:clamp(38px,5.2vw,62px)}.contact-links a{padding:13px 16px;border-radius:8px;background:rgba(255,255,255,.055);transition:.2s}.contact-links a:hover{border-color:rgba(115,229,238,.5);transform:translateY(-2px)}
+footer{padding:29px 0;border-color:rgba(190,199,255,.1)}
+.reveal{transform:translateY(24px)}
+@media(max-width:850px){.wrap{width:min(var(--max),calc(100% - 38px))}.hero{min-height:auto;padding:78px 0 90px}.hero-art{min-height:400px}.stats{margin-top:0}.project.featured{padding:28px}}
+@media(max-width:620px){.wrap{width:calc(100% - 30px)}.nav-inner{height:68px}.hero{padding:60px 0 72px}.hero:after{display:none}h1{font-size:clamp(48px,13vw,70px)}.hero-art{min-height:330px}.orb{width:270px;height:270px}.orbit{width:290px;height:290px}.orbit.two{width:330px;height:330px}.code-card{max-width:320px}.code-body{font-size:10px;padding:21px}.stats{border-radius:10px}.stat{padding:16px 18px}.stat+.stat{border-left:0;border-top:1px solid var(--line)}section{padding:82px 0}.panel{padding:23px}.project,.project.featured,.experience{padding:23px}.project{min-height:0}.contact-card{padding:32px 23px}.contact-links{display:grid}.contact-links a{overflow-wrap:anywhere}}
+
+
+/* Featured Flower Vault treatment */
+.project.flower-feature{grid-template-columns:1.08fr .92fr;gap:34px;padding:34px;background:linear-gradient(120deg,rgba(39,29,59,.97),rgba(15,27,42,.98));border-color:rgba(240,171,252,.28)}
+.flower-feature h3{font-size:clamp(28px,3.4vw,40px);margin:13px 0 15px}.flower-mark{color:#f0abfc;font-size:.8em}
+.flower-feature p{font-size:13px;max-width:650px}.flower-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:23px}.flower-note{font:10px "DM Mono",monospace;color:#a5aec8}
+.flower-visual{display:flex;flex-direction:column;justify-content:center;gap:12px;min-width:0}.flower-window{overflow:hidden;border:1px solid rgba(240,171,252,.25);border-radius:18px;background:linear-gradient(145deg,#241c35,#101b2a);box-shadow:0 22px 55px rgba(0,0,0,.28);transform:rotate(1deg)}
+.flower-window-top,.flower-window-bottom{display:flex;align-items:center;gap:6px;padding:13px 15px;color:#b9b3ce;font:9px "DM Mono",monospace;letter-spacing:.1em}.flower-window-top{border-bottom:1px solid rgba(255,255,255,.08)}.flower-window-top span{width:6px;height:6px;border-radius:50%;background:#f0abfc}.flower-window-top span:nth-child(2){background:#c4b5fd}.flower-window-top span:nth-child(3){background:#67e8f9}.flower-window-top b{margin-left:auto;font-weight:500;color:#e9d5ff}
+.flower-art{height:245px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(240,171,252,.18),transparent 48%),linear-gradient(145deg,rgba(167,139,250,.08),rgba(103,232,249,.04))}.flower-orbit{position:absolute;width:190px;height:190px;border:1px solid rgba(240,171,252,.2);border-radius:50%}.flower-bloom{position:absolute;top:43px;font-size:105px;line-height:1;color:#f0abfc;text-shadow:0 0 38px rgba(240,171,252,.32);z-index:2}.flower-stem{position:absolute;top:137px;width:3px;height:82px;background:linear-gradient(#9d8acb,#79b9a0);border-radius:5px}.flower-leaf{position:absolute;top:170px;width:38px;height:17px;background:linear-gradient(120deg,#9bd5b0,#477c77);border-radius:100% 0 100% 0}.leaf-one{margin-left:-27px;transform:rotate(18deg)}.leaf-two{margin-left:27px;transform:scaleX(-1) rotate(18deg)}.flower-caption{position:absolute;bottom:18px;color:#eadcf6;font:italic 12px Manrope,sans-serif;letter-spacing:.04em}
+.flower-window-bottom{justify-content:space-between;border-top:1px solid rgba(255,255,255,.08);color:#8e91ad}.flower-side-note{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025);font:9px "DM Mono",monospace;color:#9da8c8}.flower-side-note strong{color:#f0abfc;font-weight:500}
+@media(max-width:760px){.project.flower-feature{grid-template-columns:1fr;padding:23px}.flower-art{height:215px}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-inner">
+  <a class="brand" href="#home">manasa<span>.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+  </div>
+</div></nav>
+
+<main id="home" class="wrap">
+  <header class="hero">
+    <div>
+      <div class="availability"><span class="dot"></span> AI & ML ENGINEERING STUDENT · TUMAKURU, INDIA</div>
+      <p class="eyebrow" style="margin:27px 0 0">Hello, I'm</p>
+      <h1>Manasa M B<span class="gradient">.</span><br><span class="gradient">Building with</span><br>curiosity.</h1>
+      <p class="hero-copy">I’m a final-year Artificial Intelligence & Machine Learning student interested in building useful software — from full-stack applications with Java and Spring Boot to AI-powered experiences with Python, RAG and Gemini.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore my work <span>↘</span></a>
+        <a class="btn secondary" href="mailto:mbmanasa777@gmail.com">Contact me <span>↗</span></a>
+      </div>
+      <div class="quick-links">
+        <a href="https://www.linkedin.com/in/manasa-mb-a0a900361/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
+        <a href="https://github.com/Manasa13924" target="_blank" rel="noreferrer">GITHUB ↗</a>
+        <a href="mailto:mbmanasa777@gmail.com">EMAIL ↗</a>
+        <a href="tel:+919743145753">PHONE ↗</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Decorative code illustration">
+      <div class="orb"></div><div class="orbit"></div><div class="orbit two"></div>
+      <div class="code-card">
+        <div class="code-top"><i class="ball"></i><i class="ball"></i><i class="ball"></i><span style="margin-left:8px">manasa.java</span></div>
+        <div class="code-body">
+          <div><span class="purple">public class</span> <span class="blue">Developer</span> {</div>
+          <div>&nbsp;&nbsp;<span class="purple">String</span> focus = <span class="green">"AI + Software"</span>;</div>
+          <div>&nbsp;&nbsp;<span class="purple">String</span> mindset = <span class="green">"Always learning"</span>;</div>
+          <div>&nbsp;&nbsp;<span class="purple">List</span> skills = <span class="pink">buildAndLearn()</span>;</div>
+          <div>&nbsp;</div>
+          <div>&nbsp;&nbsp;<span class="purple">void</span> create() {</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;learn();</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;build();</div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;improve();</div>
+          <div>&nbsp;&nbsp;}</div>
+          <div>}</div>
+        </div>
+        <div class="code-foot"><span>JAVA · PYTHON · AI/ML</span><span>● READY TO BUILD</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="stats reveal">
+    <div class="stat"><strong class="gradient">9.36</strong><span>CGPA · Department Rank 1</span></div>
+    <div class="stat"><strong>02</strong><span>Internship experiences</span></div>
+    <div class="stat"><strong>05</strong><span>Projects featured</span></div>
+  </div>
+
+  <section id="about">
+    <div class="section-head reveal"><div><div class="eyebrow">01 / A little about me</div><h2>Curious by nature.<br><span class="gradient">Builder by practice.</span></h2></div><p>A student perspective with an engineering mindset: understand the problem, learn the tools, build a solution, and keep improving it.</p></div>
+    <div class="about-grid">
+      <div class="panel about-main reveal">
+        <div class="mini-label">My introduction</div>
+        <div class="quote">I enjoy turning ideas into <em>working applications.</em></div>
+        <p>I'm pursuing a B.E. in Artificial Intelligence and Machine Learning at Sri Siddhartha Institute of Technology. My work spans backend development, responsive interfaces, data workflows and AI-powered applications.</p>
+        <p>Through internships and academic projects, I've worked with Java Spring Boot, REST APIs, MySQL, Python, RAG pipelines and the Gemini API. I'm looking to grow as a software engineer and contribute to practical, scalable products.</p>
+      </div>
+      <div class="panel reveal">
+        <div class="mini-label">What I'm interested in</div>
+        <div class="focus-list">
+          <div class="focus-item"><div class="focus-icon">⌘</div><div><b>Full-stack engineering</b><span>Java, Spring Boot, REST APIs and databases</span></div></div>
+          <div class="focus-item"><div class="focus-icon">✳</div><div><b>Applied AI</b><span>RAG, Gemini API, computer vision and ML workflows</span></div></div>
+          <div class="focus-item"><div class="focus-icon">◈</div><div><b>Product-minded development</b><span>Accessible interfaces, useful features and deployment</span></div></div>
+          <div class="focus-item"><div class="focus-icon">↗</div><div><b>Continuous learning</b><span>Agile collaboration, debugging and improving through feedback</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head reveal"><div><div class="eyebrow">02 / Selected work</div><h2>Projects with a <span class="gradient">purpose.</span></h2></div><p>A selection of five projects from my resume, covering AI applications, data analysis and full-stack development.</p></div>
+    <div class="project-tools reveal" role="group" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">ALL PROJECTS</button>
+      <button class="filter" data-filter="ai">AI & DATA</button>
+      <button class="filter" data-filter="fullstack">FULL-STACK</button>
+    </div>
+    <div class="projects">
+      <article class="project featured flower-feature reveal" data-category="fullstack">
+        <div>
+          <div class="project-number">01 / FEATURED · FULL-STACK DEVELOPMENT</div>
+          <h3>The Flower Vault <span class="flower-mark">✿</span></h3>
+          <p>A full-stack flower ordering application co-developed during my Junior Frontend Developer internship at YuvaIntern (with NSDC). I built the responsive storefront and connected it to a Spring Boot REST API using asynchronous fetch calls.</p>
+          <p>The project includes a MySQL-backed backend, API endpoints and error handling for catalog browsing and order flows, client-side validation, and deployment of the frontend and backend. A GitHub Pages preview is also available.</p>
+          <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Spring Boot</span><span class="tag">Spring Data JPA</span><span class="tag">MySQL</span><span class="tag">REST API</span><span class="tag">Render</span></div>
+          <div class="flower-actions"><a class="btn primary" href="https://manasa13924.github.io/arts-of-flower-frontend/" target="_blank" rel="noreferrer">Explore live preview ↗</a><span class="flower-note">Frontend preview · GitHub Pages</span></div>
+        </div>
+        <div class="flower-visual">
+          <div class="flower-window">
+            <div class="flower-window-top"><span></span><span></span><span></span><b>THE FLOWER VAULT</b></div>
+            <div class="flower-art"><div class="flower-orbit"></div><div class="flower-bloom">✿</div><div class="flower-leaf leaf-one"></div><div class="flower-leaf leaf-two"></div><div class="flower-stem"></div><div class="flower-caption">A little beauty, delivered.</div></div>
+            <div class="flower-window-bottom"><span>FLOWER COLLECTION</span><span>01 — 05</span></div>
+          </div>
+          <div class="flower-side-note"><strong>Internship project</strong><span>YuvaIntern · NSDC</span><span>Jul–Aug 2026</span></div>
+        </div>
+      </article>
+      <article class="project reveal" data-category="ai">
+        <div>
+          <div class="project-number">01 / AI · COMPUTER VISION · PWA</div>
+          <h3>AI-Powered Soil Analytics System</h3>
+          <p>A full-stack soil health platform that combines phone-camera soil photos with lab values such as NPK, pH, organic matter and moisture to recommend fertilizers and suitable crops.</p>
+          <p>Built a CNN workflow using OpenCV preprocessing and fused image features with a gradient-boosted model on test data. Added Grad-CAM and SHAP explainability, FastAPI predictions, and an installable Next.js PWA with Hindi/Kannada support, Sarvam AI voice read-out and downloadable PDF reports.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">ResNet-50 / EfficientNet</span><span class="tag">OpenCV</span><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Sarvam AI</span></div>
+        </div>
+        <div class="project-side">
+          <div class="mini-label">Project focus</div>
+          <div class="metric"><strong>Soil image + lab data</strong><span>Combined inputs for soil assessment</span></div>
+          <div class="metric"><strong>Explainable predictions</strong><span>Grad-CAM and SHAP</span></div>
+          <div class="metric"><strong>Mobile-first delivery</strong><span>Multilingual PWA and PDF reports</span></div>
+          <div class="metric"><strong>Infosys Springboard</strong><span>Industry-mentored project · Oct–Dec 2026</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="ai">
+        <div class="project-number">02 / GENERATIVE AI · RAG</div>
+        <h3>Civic & Legal Navigator</h3>
+        <p>A multilingual app that checks government-scheme eligibility from uploaded PDFs in English, Hindi and Kannada, returning answers with page-level citations. Includes local OCR for scanned PDFs, chunking, Gemini embeddings, ChromaDB vector search, structured JSON answers and follow-up questions for missing details. User accounts are secured with bcrypt, with retry/fallback across Gemini models.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Gemini API</span><span class="tag">ChromaDB</span><span class="tag">SQLite</span><span class="tag">RAG</span></div>
+      </article>
+      <article class="project reveal" data-category="ai">
+        <div class="project-number">03 / DATA ENGINEERING · ML</div>
+        <h3>YouTube Trend ETL & AI Analysis Dashboard</h3>
+        <p>An ETL pipeline using the YouTube Data API to ingest, clean and structure video metrics. A Random Forest Regression model forecasts viewership trends, while Gemini API sentiment analysis and content insights are presented in an interactive Streamlit dashboard.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">YouTube Data API</span><span class="tag">Gemini API</span><span class="tag">Scikit-learn</span><span class="tag">Streamlit</span></div>
+      </article>
+      <article class="project reveal" data-category="fullstack">
+        <div class="project-number">04 / BACKEND · MVC</div>
+        <h3>Student Management System</h3>
+        <p>A secure MVC web application with Spring Security authentication and authorization, plus CRUD operations for student records using Spring Data JPA and MySQL. Includes responsive Thymeleaf interfaces, global exception handling and duplicate-email validation.</p>
+        <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">JPA</span><span class="tag">Thymeleaf</span><span class="tag">MySQL</span><span class="tag">Maven</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head reveal"><div><div class="eyebrow">03 / Experience</div><h2>Learning by <span class="gradient">doing.</span></h2></div><p>Internship experience across AI project development and frontend/full-stack integration.</p></div>
+    <div class="exp-grid">
+      <article class="experience reveal">
+        <div class="exp-top"><h3>Virtual Software Engineering Intern</h3><span class="date">OCT–DEC 2026</span></div>
+        <div class="company">Infosys Springboard</div>
+        <ul><li>Completed an industry-mentored, milestone-based AI project across data ingestion, ML modelling, recommendation engine, PWA and final testing.</li><li>Worked with agile workflows, model evaluation practices and code reviews.</li><li>Delivered project documentation and a final demo.</li></ul>
+      </article>
+      <article class="experience reveal">
+        <div class="exp-top"><h3>Junior Frontend Developer Intern</h3><span class="date">JUL–AUG 2026</span></div>
+        <div class="company">YuvaIntern · with NSDC</div>
+        <ul><li>Built The Flower Vault's responsive UI and integrated it with a Spring Boot REST API using async fetch calls.</li><li>Published a static frontend preview on GitHub Pages and deployed the full-stack app on Render.</li><li>Handled CORS integration, client-side validation and Git/GitHub release workflows across agile milestones.</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head reveal"><div><div class="eyebrow">04 / Technical toolkit</div><h2>Tools I work <span class="gradient">with.</span></h2></div><p>A resume-grounded snapshot of languages, frameworks, platforms and engineering practices.</p></div>
+    <div class="skills-grid">
+      <div class="skill-box reveal"><h3>⌘ &nbsp; Languages</h3><p>Java (OOP)<br>Python<br>C<br>SQL<br>JavaScript</p></div>
+      <div class="skill-box reveal"><h3>⌁ &nbsp; Backend & tools</h3><p>Spring Boot · Spring Security<br>Spring Data JPA · Hibernate<br>FastAPI · REST APIs<br>Maven · Git/GitHub</p></div>
+      <div class="skill-box reveal"><h3>▧ &nbsp; Web & databases</h3><p>HTML5 · CSS3 · Next.js<br>Async Fetch API<br>MySQL · PostgreSQL · SQLite</p></div>
+      <div class="skill-box reveal"><h3>✳ &nbsp; AI & data</h3><p>Gemini API · RAG · ChromaDB<br>CNN (ResNet/EfficientNet)<br>OpenCV · Scikit-learn<br>Pandas · NumPy · Streamlit</p></div>
+      <div class="skill-box reveal"><h3>☁ &nbsp; Cloud</h3><p>AWS (foundational)</p></div>
+      <div class="skill-box reveal"><h3>↗ &nbsp; Practices</h3><p>SDLC / Agile<br>Code review · Debugging<br>Testing & deployment</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head reveal"><div><div class="eyebrow">05 / Education</div><h2>The learning <span class="gradient">foundation.</span></h2></div></div>
+    <div class="panel reveal">
+      <div class="education-grid">
+        <div class="edu"><h3>Sri Siddhartha Institute of Technology</h3><p>B.E. · Artificial Intelligence and Machine Learning</p><p>Tumakuru · Expected Jul 2027</p><div class="result">CGPA: 9.36 / 10 · Department Rank 1</div></div>
+        <div class="edu"><h3>BGS PU College</h3><p>Class 12 · PCM + Biology · State Board</p><p>2022–2023</p><div class="result">93%</div></div>
+      </div>
+      <div style="border-top:1px solid var(--line);margin-top:25px;padding-top:20px"><div class="mini-label">Relevant coursework</div><p class="muted" style="font-size:12px;margin:9px 0 0">Data Structures & Algorithms · OOP (Java) · Machine Learning · DBMS (SQL)</p></div>
+    </div>
+  </section>
+
+  <section id="beyond">
+    <div class="section-head reveal"><div><div class="eyebrow">06 / Beyond the code</div><h2>Milestones & <span class="gradient">community.</span></h2></div><p>Recognition, teamwork and opportunities to contribute beyond coursework.</p></div>
+    <div class="credential-grid">
+      <div class="panel reveal"><div class="mini-label">Certifications</div><div class="credential-list" style="margin-top:14px">
+        <div class="credential">Full-Stack & Enterprise Java Training <span>TNS India Foundation · 2026</span></div>
+        <div class="credential">Data Visualisation: Empowering Business with Effective Insights <span>Tata (Forage) · 2026</span></div>
+        <div class="credential">AWS Educate: Introduction to Cloud 101 <span>AWS · 2026</span></div>
+        <div class="credential">Typography for the Web <span>Mind Luster · 2025</span></div>
+        <div class="credential">Python & AI Bootcamp (7 Days) <span>DevTown x Google Developers · 2023</span></div>
+      </div></div>
+      <div class="panel reveal"><div class="mini-label">Achievements & activities</div><div class="achievement-list" style="margin-top:17px">
+        <div class="achievement"><i>✦</i><span><b>InnoHack Summit · Apr 2026</b><br>Built a Smart Emergency Vehicle System prototype in a 24-hour hackathon against 50+ teams.</span></div>
+        <div class="achievement"><i>✦</i><span><b>Academic Excellence Award</b><br>Department Rank 1 across semesters (9.36 CGPA).</span></div>
+        <div class="achievement"><i>✦</i><span><b>National Level Project Exhibition</b><br>Presented a technical project to judges and industry professionals.</span></div>
+        <div class="achievement"><i>✦</i><span><b>IEEE Volunteer</b><br>Coordinated technical workshops and logistics for 100+ attendees.</span></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="contact-card reveal">
+      <div class="eyebrow">07 / Contact</div>
+      <h2>Have an opportunity<br>or an idea? <span class="gradient">Let's talk.</span></h2>
+      <p>I'm interested in software engineering opportunities where I can keep learning, contribute to real products and work with a collaborative team.</p>
+      <div class="contact-links">
+        <a href="mailto:mbmanasa777@gmail.com">✉ &nbsp; Email: mbmanasa777@gmail.com</a>
+        <a href="tel:+919743145753">☎ &nbsp; Phone: +91 97431 45753</a>
+        <a href="https://www.linkedin.com/in/manasa-mb-a0a900361/" target="_blank" rel="noreferrer">LinkedIn profile ↗</a>
+        <a href="https://github.com/Manasa13924" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 MANASA M B</span><span>DESIGNED WITH CURIOSITY · BUILT WITH CODE</span><span>TUMAKURU, INDIA</span></div></footer>
+<script>
+const filters=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('.project')];
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.toggle('active',x===btn));const f=btn.dataset.filter;cards.forEach(card=>{card.style.display=(f==='all'||card.dataset.category===f)?'':'none'})}));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+<div class="visual-note" aria-hidden="true"></div>
+</body>
+</html>
